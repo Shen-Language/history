@@ -97,6 +97,12 @@ The small core does its job. Within eighteen months of its release, Shen runs on
 
 Much of this is other people’s work. Before Shen is even released, Kian Wilcox starts the port to SBCL, and [Vasil Diadov](https://github.com/vasil-sd) has an experimental one running on Gambit Scheme.[^sbcl2011][^gambit2] [Ramil Farkhshatov](https://github.com/gravicappa) brings Shen to JavaScript[^js] and Python,[^python] [Håkan Råberg](https://github.com/hraberg) to Clojure[^clojure] and then to Java,[^java] [Bruno Deferrari](https://github.com/tizoc) to Chibi Scheme,[^chibi] and [Greg Spurrier](https://github.com/gregspurrier) to Ruby.[^ruby] In May 2013 [Matthieu Lagacherie](https://github.com/lmatthieu) announces a second port to Python,[^pyshen] and [wehu](https://github.com/wehu) publishes one in C++.[^cpp]
 
+### 2012–14: Two books
+
+*The Book of Shen* goes out to its first readers in November 2012.[^tbos1] A fuller second edition, in January 2014, becomes the standard for the language.[^canon] The fifth appears in 2025.[^tbos5]
+
+*Logic, Proof and Computation* follows in December 2014.[^lpc2] It teaches logic from the beginning, with Shen programs to check the reader’s proofs.[^lpcintro] Tarver wrote the first version within a month, on a journey to China in the early 2000s.[^lpc1]
+
 ### 2014–18: A second wave
 
 [Mark Thom](https://github.com/mthom) writes Shentong, a port to Haskell.[^haskell] [Robert Koeninger](https://github.com/rkoeninger) brings Shen to .NET[^clr] and again to JavaScript,[^shenscript] and [Aditya Siram](https://github.com/deech) to Emacs Lisp.[^elisp]
@@ -109,9 +115,15 @@ In April 2017 Koeninger sets up a repository for the SBCL port.[^sbcl] Within da
 
 Shen 17 moves to the BSD license in February.[^bsd]
 
+### 2015: Shen Professional
+
+In August Tarver reopens Lambda Associates to build Shen Professional, a commercial, closed-source version of the language.[^lambda] The first downloads go out at the end of September.[^sp1]
+
+It is where Tarver’s work on Shen continues for the next few years. Version 28, in January 2021, already separates a symbol from the function it names.[^sp28]
+
 ### 2016: The kernel passes to the community
 
-Without funding, Tarver has stopped maintaining the open-source kernel, whose last release was in May 2015.[^stopped] In October Siram proposes developing it on GitHub,[^proposal] where Deferrari has kept a mirror of it.[^mirror] The mirror becomes the working repository. Deferrari releases Shen 19.3 from it in February 2017[^k193] and Shen 20 in April,[^k20] with contributions from Koeninger and others.[^contributors]
+By now Tarver has stopped maintaining the open-source kernel, whose last release was in May 2015.[^stopped] In October Siram proposes developing it on GitHub,[^proposal] where Deferrari has kept a mirror of it.[^mirror] The mirror becomes the working repository. Deferrari releases Shen 19.3 from it in February 2017[^k193] and Shen 20 in April,[^k20] with contributions from Koeninger and others.[^contributors]
 
 ### 2018: A sleepless summer
 
@@ -129,11 +141,21 @@ After working on it privately from 2019, Tarver releases a new kernel with every
 
 In March Deferrari releases version 32 of the community kernel, the first full release based on Tarver’s new one.[^k32] Deferrari still maintains it, bringing in Tarver’s new S kernels for the ports to build on.[^kernels]
 
+### 2023–24: Back to logic
+
+Tools for logic that began in Shen Professional[^ftp] become open source. In March 2023 comes THORN, a theorem prover for first-order logic in 588 lines of Shen.[^thorn] In June comes the Logic Lab, for building proof systems for logics of one’s own, with a book about it.[^lab] A third edition of *Logic, Proof and Computation* has its programs largely rebuilt with the Logic Lab.[^lpc3]
+
+In September 2023 Tarver releases Yggdrasil,[^ygg] an idea from ten years before. It turns a Shen program into one that runs on its own in another language.[^yggpage] Shen/tk, for writing graphical programs, follows in June 2024.[^tk]
+
 ### 2026: Old ports, new ports
 
 By now many ports no longer build, or have fallen behind the kernel. In September Tarver announces a revival. Working with ChatGPT, he brings three of them up to the S series: Python, Java and JavaScript.[^revival] The JavaScript one, first written by Farkhshatov in 2012, becomes Shen online.[^online]
 
 Others pick up old ports too. [Pierre Rouleau](https://github.com/pierre-rouleau) continues the one for Emacs Lisp,[^elisp2] and [Reuben Brooks](https://github.com/pyrex41) those for C,[^c2] Go[^newports] and GraalVM.[^truffle2] Brooks and Deferrari bring the community’s Common Lisp port from Shen 22 to the S series.[^cl41][^cl43] Brooks also writes new ports, for Rust, LuaJIT,[^newports] Julia,[^julia] Swift[^swift] and WebAssembly,[^wasm] and Deferrari writes Shen/JIT, which compiles Shen to native code.[^jit]
+
+### 2026: Forty years of THORN
+
+In November Tarver announces THORN 22, which he expects to be the last. It makes 40 million inferences a second. The first theorem prover he wrote, as a novice Lisp programmer forty years earlier, made ten. It was called THORN too.[^thorn22]
 
 <!-- Sources, numbered on the page in the order the story cites them. -->
 
@@ -202,3 +224,20 @@ Others pick up old ports too. [Pierre Rouleau](https://github.com/pierre-rouleau
 [^seat7]: Mark Tarver, [Elevation to the 2011 committee; Chris Double and Neal Alexander](https://groups.google.com/g/qilang/c/jmU1d1kX9Sw/m/qQw2XA8OBAAJ), 26 October 2021
 [^vice]: Mark Tarver, [Bruno Deferrari becomes vice-chairman of the 2011 committee](https://groups.google.com/g/qilang/c/__ActgFrZ_o/m/arCytkbnCgAJ), 3 December 2021
 [^members]: Mark Tarver, [Community](https://shenlanguage.org/community.html), members as of 2021
+[^lambda]: Mark Tarver, [Lambda Associates is reformed](https://groups.google.com/g/qilang/c/PCw7d33Tzv8/m/rndQLlhqAwAJ), 30 August 2015
+[^sp1]: Mark Tarver, [Shen Professional is green to go](https://groups.google.com/g/qilang/c/7iIBTOtVnmw/m/Vry6ooxFCgAJ), 30 September 2015
+[^sp28]: Mark Tarver, [SP 28 and its predecessors - ten years of development](https://groups.google.com/g/qilang/c/RigkdGwzyAU/m/UZo2Kw9MCQAJ), 29 January 2021
+[^tbos1]: Mark Tarver, [TBoS is now going out](https://groups.google.com/g/qilang/c/Rg9gMwH-mYM/m/xuds0F88CZsJ), 15 November 2012
+[^canon]: Mark Tarver, [Volunteer work to assemble canonical test suite](https://groups.google.com/g/qilang/c/030OiCTi5vs/m/0Za6JScjOB0J), 25 September 2014
+[^tbos5]: Mark Tarver, [Book of Shen 5th edition](https://groups.google.com/g/qilang/c/AOk70oovWFs/m/eVA2B88XAgAJ), 22 May 2025
+[^lpc2]: Mark Tarver, [“Logic, Proof and Computation” is now available](https://groups.google.com/g/qilang/c/yFqht53ik8Y/m/TVUGkW1THocJ), 1 December 2014
+[^lpcintro]: Mark Tarver, [Online course in combined logic coming up](https://groups.google.com/g/qilang/c/_5T3Z4eh3s4/m/VEFC8KcLuNwJ), 29 April 2014
+[^lpc1]: Mark Tarver, [Hi, I was just wondering...](https://groups.google.com/g/qilang/c/HxaCVkVycz0/m/gNo-fdakfckJ), 14 February 2009
+[^ftp]: Mark Tarver, [The anatomy of a high-performance theorem-prover](https://groups.google.com/g/qilang/c/N5zJ02GBddo/m/GlQ9jE6wBQAJ), 26 September 2016
+[^thorn]: Mark Tarver, [Release of FTP under THORN title](https://groups.google.com/g/qilang/c/eJrwqTlNcjA/m/9ZkYpCf4AgAJ), 13 March 2023
+[^lab]: Mark Tarver, [Programming the Logic Lab](https://groups.google.com/g/qilang/c/Q5AyWIvQlPg/m/dDYR4CJJAwAJ), 24 June 2023
+[^lpc3]: Mark Tarver, [About Logic, Proof and Computation, 3rd edition](https://groups.google.com/g/qilang/c/lbJPdK7XJ4k/m/P6Qx1DE3CgAJ), 29 April 2023
+[^ygg]: Mark Tarver, [Yggdrasil 1.0](https://groups.google.com/g/qilang/c/x45f0hW0DCY/m/cwXuNQmRAQAJ), 4 September 2023
+[^yggpage]: Mark Tarver, [Yggdrasil](https://shenlanguage.org/yggdrasil.html)
+[^tk]: Mark Tarver, [Shen/tk 1.0 is available](https://groups.google.com/g/qilang/c/ihosaApGdOg/m/kkm-ix1ZDwAJ), 4 June 2024
+[^thorn22]: Mark Tarver, [THORN 22 the last mark](https://groups.google.com/g/qilang/c/rswoJIXYMb0/m/Hu1ECqRuCQAJ), 13 November 2026
