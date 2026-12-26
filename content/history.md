@@ -89,7 +89,7 @@ A public appeal in 2010 pays for the work. Shen appears in September 2011,[^shen
 
 The small core does its job. Within eighteen months of its release, Shen runs on Common Lisp, Scheme, Clojure, JavaScript, Java, Python and Ruby.[^account]
 
-Much of this is other people’s work. [Vasil Diadov](https://github.com/vasil-sd) has an experimental Scheme port running before Shen is even released.[^gambit][^gambit2] [Ramil Farkhshatov](https://github.com/gravicappa) brings Shen to JavaScript[^js] and Python,[^python] [Håkan Råberg](https://github.com/hraberg) to Clojure[^clojure] and then to Java,[^java] [Bruno Deferrari](https://github.com/tizoc) to Chibi Scheme,[^chibi] and [Greg Spurrier](https://github.com/gregspurrier) to Ruby.[^ruby] In May 2013 [Matthieu Lagacherie](https://github.com/lmatthieu) announces a second port to Python,[^pyshen] and [wehu](https://github.com/wehu) publishes one in C++.[^cpp]
+Much of this is other people’s work. Before Shen is even released, Kian Wilcox starts the port to SBCL, and [Vasil Diadov](https://github.com/vasil-sd) has an experimental one running on Gambit Scheme.[^sbcl2011][^gambit2] [Ramil Farkhshatov](https://github.com/gravicappa) brings Shen to JavaScript[^js] and Python,[^python] [Håkan Råberg](https://github.com/hraberg) to Clojure[^clojure] and then to Java,[^java] [Bruno Deferrari](https://github.com/tizoc) to Chibi Scheme,[^chibi] and [Greg Spurrier](https://github.com/gregspurrier) to Ruby.[^ruby] In May 2013 [Matthieu Lagacherie](https://github.com/lmatthieu) announces a second port to Python,[^pyshen] and [wehu](https://github.com/wehu) publishes one in C++.[^cpp]
 
 ### 2014–18: A second wave
 
@@ -97,7 +97,7 @@ Much of this is other people’s work. [Vasil Diadov](https://github.com/vasil-s
 
 In 2017 come C[^c] and another port to the Java virtual machine from [Tatsuya Tsuda](https://github.com/otabat),[^jvm] Wasp Lisp from [Chris Double](https://github.com/doublec),[^wasp] Go from [Arthur Mao](https://github.com/tiancaiamao)[^go] and GraalVM from [Ragnar Dahlén](https://github.com/ragnard).[^truffle] [Sebastian Borrazas](https://github.com/sborrazas) follows with Erlang in 2018.[^erlang]
 
-In April 2017 Koeninger sets up a repository for Tarver’s SBCL port.[^sbcl] Within days Deferrari publishes it under the Shen-Language organization and updates it to Shen 20,[^sbclorg] and in May Koeninger merges it with the CLisp one into a single Common Lisp port.[^unified]
+In April 2017 Koeninger sets up a repository for the SBCL port.[^sbcl] Within days Deferrari publishes it under the Shen-Language organization and updates it to Shen 20,[^sbclorg] and in May Koeninger merges it with the CLisp one into a single Common Lisp port.[^unified]
 
 ### 2015: Open source
 
@@ -131,7 +131,7 @@ Others pick up old ports too. [Pierre Rouleau](https://github.com/pierre-rouleau
 [^qi2]: Mark Tarver, [Qi II is released](https://groups.google.com/g/qilang/c/GFaFXqElI9U/m/Bukq9ppZFycJ), 27 November 2008
 [^qi103]: Mark Tarver, [Qi 1.03 available](https://groups.google.com/g/qilang/c/SeknM-ZxCxk/m/xmjkkriBIC4J), 6 January 2009
 [^shen17]: Mark Tarver, [Shen 1.7 to be released](https://groups.google.com/g/qilang/c/ZFMf5oqsymg/m/W5HEMd_W5TkJ), 22 September 2011
-[^gambit]: Kian, [Shen timeline](https://groups.google.com/g/qilang/c/i61t2wZIR_U/m/p-xVw3UsWF0J), 13 September 2011
+[^sbcl2011]: Mark Tarver, [Shen runs under SBCL](https://groups.google.com/g/qilang/c/CbtoZqrC_RE/m/BCEg-alnL2cJ), 22 August 2011
 [^gambit2]: Mark Tarver, [set and lambda](https://groups.google.com/g/qilang/c/UK2JGfDl3X8/m/7s0eNf2THCwJ), 17 March 2012
 [^js]: Ramil Farkhshatov, [Shen-js](https://groups.google.com/g/qilang/c/jPhG0YmuJjs/m/bYtau_wHlsIJ), 26 January 2012
 [^python]: Ramil Farkhshatov, [Shen-py](https://groups.google.com/g/qilang/c/RclCynh8_hA/m/cgUKmtna7HMJ), 29 April 2013; [first commit](https://github.com/gravicappa/shen-py) 18 February 2013
