@@ -51,6 +51,8 @@ A `[[gap]]` marks a long pause between releases on the timeline and in the list.
 
 ## Editing the story
 
+Cite a source with `[^name]` after the claim, and describe it on a line of its own at the end of the file: `[^name]: Author, [title](url), date`. The build numbers the sources, and fails if one is missing or never cited.
+
 `content/history.md` starts with the opening paragraph. Each `##` heading is a language, followed by its years, and each `### year: title` an event. Besides paragraphs, an event can hold two kinds of figure, each with its caption after the opening fence:
 
 ````markdown

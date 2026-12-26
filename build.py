@@ -87,6 +87,35 @@ def blocks(text):
         yield "p", " ".join(paragraph), []
 
 
+def cite(text):
+    """Take the `[^name]: source` lines out of the story, and number each `[^name]`."""
+    sources, order = {}, []
+
+    def define(m):
+        if m[1] in sources:
+            fail([f"history.md: two sources are named {m[1]!r}"])
+        sources[m[1]] = m[2].strip()
+        return ""
+
+    def number(m):
+        if m[1] not in sources:
+            fail([f"history.md: no source is named {m[1]!r}"])
+        if m[1] not in order:
+            order.append(m[1])
+        n = order.index(m[1]) + 1
+        title = html.escape(re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", sources[m[1]]))
+        return f'<sup><a href="#source-{n}" title="{title}">{n}</a></sup>'
+
+    text = re.sub(r"^\[\^([\w-]+)\]:(.*)$", define, text, flags=re.M)
+    page = re.sub(r"\[\^([\w-]+)\]", number, story(text))
+    unused = [name for name in sources if name not in order]
+    if unused:
+        fail([f"history.md: nothing cites the source {name!r}" for name in unused])
+    items = "".join(f'<li id="source-{n}">{inline(sources[name])}</li>'
+                    for n, name in enumerate(order, 1))
+    return page, f"<ol>{items}</ol>"
+
+
 def story(text):
     out, state = [], "lead"      # lead -> era -> span -> event
     for kind, arg, lines in blocks(text):
@@ -274,9 +303,11 @@ def main():
     check(data, tags)
     releases, gaps = data["release"], data.get("gap", [])
 
+    history, sources = cite((ROOT / "content/history.md").read_text("utf-8"))
     parts = {
         "count": str(len(releases)),
-        "story": story((ROOT / "content/history.md").read_text("utf-8")),
+        "story": history,
+        "sources": sources,
         "timeline": timeline(releases, gaps, tags),
         "releases": release_list(releases, gaps, tags),
     }
