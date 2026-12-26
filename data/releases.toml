@@ -1,0 +1,774 @@
+# Every known release of Qi and Shen, oldest first. README.md explains the fields.
+# S30 and S40.1 are left out: Mark mentioned them, but no public release is known.
+
+highlights = [
+  "Starts something new",
+  "New language feature",
+  "Major part replaced",
+]
+
+[[gap]]
+start = 2015-06-20
+end = 2021-09-20
+label = "No original releases"
+text = "Mark Tarver’s original releases pause here for six years. The portable version of Shen carried on separately on GitHub, and the S series that follows grew out of Shen Professional."
+
+[[release]]
+language = "Qi"
+version = "6.1"
+date = 2005-04-17
+link = "https://web.archive.org/web/20050421051503/http://www.lambdassociates.org/download.htm"
+recovered = "from the Internet Archive"
+highlight = "Starts something new"
+summary = "The first public release, with Qi Prolog, Qi-YACC and the web edition of *Functional Programming in Qi*. Its Prolog compiled to a new design, the Abstract Unification Machine."
+
+[[release]]
+language = "Qi"
+version = "6.2"
+date = 2005-07-22
+date_text = "Mid-2005"
+link = "https://web.archive.org/web/2006*/http://www.lambdassociates.org/Qi6.2.zip"
+recovered = "from the Internet Archive"
+summary = "Added `occurs-check`, a switch for the check that stops Prolog building circular terms, and the functions `specialise` and `unspecialise`."
+
+[[release]]
+language = "Qi"
+version = "7.2"
+date = 2007-01-15
+date_text = "Early 2007"
+link = "https://web.archive.org/web/20071027163922/http://www.lambdassociates.org/Download/whatsnew.htm"
+highlight = "New language feature"
+summary = "Ran on CMU Common Lisp and on CLisp under Linux, with a reported 400% speed increase. Added `mlet` for several local assignments at once, and tuples of any length."
+
+[[release]]
+language = "Qi"
+version = "7.3"
+date = 2007-05-09
+link = "https://groups.google.com/g/qilang/c/jRVr7Agns40/m/ZQDloiEhuBMJ"
+summary = "Ported to SBCL with a significant contribution from Yaroslav Kavenchuk. Generated faster Lisp code."
+
+[[release]]
+language = "Qi"
+version = "8.0"
+date = 2007-05-23
+link = "https://groups.google.com/g/qilang/c/tyfFOi5MW4U/m/pY-T7Xx55AgJ"
+summary = "Ported to Allegro Common Lisp, and otherwise the same as 7.3."
+
+[[release]]
+language = "Qi"
+version = "9.0"
+date = 2007-07-15
+link = "https://groups.google.com/g/qilang/c/12u1BJ7bP-8/m/FG18eLVxLRsJ"
+highlight = "New language feature"
+summary = "Introduced turbo mode, which factors out tests shared by overlapping patterns so they are not repeated. `let` took over multiple assignments, replacing `mlet`."
+
+[[release]]
+language = "Qi"
+version = "II"
+date = 2008-11-27
+link = "https://groups.google.com/g/qilang/c/GFaFXqElI9U/m/Bukq9ppZFycJ"
+highlight = "Starts something new"
+summary = "A complete rewrite under a new license. Added type-secure lazy evaluation, a compiler that uses type information, and rule closures, which embed sequent rules inside functions. The second edition of the book documented it."
+
+[[release]]
+language = "Qi"
+version = "II 1.02"
+date = 2008-12-15
+link = "https://groups.google.com/g/qilang/c/pt-CXG6Tir4/m/azhGdoBJZO0J"
+summary = "Fixed a bug reported on the mailing list."
+
+[[release]]
+language = "Qi"
+version = "II 1.03"
+date = 2009-01-06
+link = "https://groups.google.com/g/qilang/c/SeknM-ZxCxk/m/xmjkkriBIC4J"
+summary = "Fixed several more bugs reported on the mailing list."
+
+[[release]]
+language = "Qi"
+version = "II 1.07"
+date = 2009-07-06
+date_text = "By Jul 2009"
+link = "https://groups.google.com/g/qilang/c/J32LH91s_30/m/HC9FfYXaxGgJ"
+summary = "In use by July 2009. No record of its changes has been found."
+
+[[release]]
+language = "Shen"
+version = "1.7"
+date = 2011-09-23
+link = "https://groups.google.com/g/qilang/c/ZFMf5oqsymg"
+tag = "shen-1.7"
+highlight = "Starts something new"
+summary = "Mark announced the first CLisp distribution, with documentation and installers for Windows, Linux and OS X."
+
+[[release]]
+language = "Shen"
+version = "1.8"
+date = 2011-09-27
+link = "https://groups.google.com/g/qilang/c/_D04jTPte7c"
+tag = "shen-1.8"
+summary = "Fixed the arity check of functions with a single rule, the error message of `tail`, the type of the tail in `@v` patterns, and the type that a function has inside its own definition."
+
+[[release]]
+language = "Shen"
+version = "1.9"
+date = 2011-10-14
+link = "https://groups.google.com/g/qilang/c/joSJBjKz9Ng"
+tag = "shen-1.9"
+summary = "Added `hdstr`, supplied missing arities for `findall` and `hdv`, and corrected the types of `intern` and `write-to-file`. Removed `core`. Added `hush`, which turns off the printing of results at the top level. The notes also list `random` as removed, but the source still defines it."
+
+[[release]]
+language = "Shen"
+version = "1.10"
+date = 2011-10-26
+link = "https://groups.google.com/g/qilang/c/RnAqeLozuBo"
+tag = "shen-1.10"
+summary = "Corrected `str` and revised macro expansion and the processing of `defmacro`."
+
+[[release]]
+language = "Shen"
+version = "1.11"
+date = 2011-10-30
+link = "https://groups.google.com/g/qilang/c/5KTM_UkWePo"
+tag = "shen-1.11"
+summary = "Fixed variable replacement inside `let`, while CLisp and SBCL builds were being tested."
+
+[[release]]
+language = "Shen"
+version = "1.12"
+date = 2011-11-01
+link = "https://groups.google.com/g/qilang/c/Cg_JolqUdpI"
+tag = "shen-1.12"
+summary = "Revised `floor`, added `ceiling`, removed `random` and moved `mod` to the maths library. Windows executables and installation instructions accompanied the release."
+
+[[release]]
+language = "Shen"
+version = "1.13"
+date = 2011-11-02
+link = "https://groups.google.com/g/qilang/c/rApxbcLbe2k"
+tag = "shen-1.13"
+summary = "Renamed the type `error` to `exception` to avoid a name clash when type-checking `trap-error`. Added `external`, which returns the symbols that a package leaves without its prefix."
+
+[[release]]
+language = "Shen"
+version = "1.14"
+date = 2011-11-05
+link = "https://groups.google.com/g/qilang/c/fXv12DPHNRc"
+tag = "shen-1.14"
+summary = "Replaced the host primitive for `function` with a Shen macro to fix partial applications. Extended `integer?` to large integers and moved more numerical functions out of the kernel."
+
+[[release]]
+language = "Shen"
+version = "2.0"
+date = 2011-11-09
+link = "https://groups.google.com/g/qilang/c/OU-KAls8cDU"
+tag = "shen-2.0"
+highlight = "New language feature"
+summary = "Introduced double-precision arithmetic and scientific notation. Mark recommended double precision to porters while allowing other implementations at the time."
+
+[[release]]
+language = "Shen"
+version = "2.1"
+date = 2011-11-25
+link = "https://groups.google.com/g/qilang/c/42OrvhMYHUc"
+tag = "shen-2.1"
+summary = "Moved mathematical operations into the maths library, removed their kernel type signatures and registered the arity of `do`."
+
+[[release]]
+language = "Shen"
+version = "3.0"
+date = 2011-12-11
+link = "https://groups.google.com/g/qilang/c/nEH9jnsxCdI"
+tag = "shen-3.0"
+highlight = "New language feature"
+summary = 'Introduced decimal character codes in strings and the primitive `n->string`. For example, `"c#57;"` represents `"9"`.'
+
+[[release]]
+language = "Shen"
+version = "3.1"
+date = 2012-02-21
+link = "https://groups.google.com/g/qilang/c/QjiI88ph29I"
+tag = "shen-3.1"
+summary = "Added `string->n` for the reverse conversion from characters to numeric codes. Fixed `tuple?` and the handling of non-compact vectors by `@v`."
+
+[[release]]
+language = "Shen"
+version = "3.2"
+date = 2012-04-26
+link = "https://groups.google.com/g/qilang/c/4gZYy-ZwYto"
+tag = "shen-3.2"
+summary = "Fixed `input+` on compound types such as `(list symbol)`. Porters needed to handle it in `eval-without-macros`. Also corrected cut handling in the sequent compiler and synonym expansion across declarations. `apply` is no longer a system function."
+
+[[release]]
+language = "Shen"
+version = "4.0"
+date = 2012-05-14
+link = "https://groups.google.com/g/qilang/c/jq5BLvvW0v4"
+tag = "shen-4.0"
+summary = "Replaced `eval-without-macros` with `eval-kl`, adopted `*stoutput*` as the standard output stream and corrected printing of large vectors."
+
+[[release]]
+language = "Shen"
+version = "4.1"
+date = 2012-05-26
+link = "https://groups.google.com/g/qilang/c/S92T5RuTK5Y"
+tag = "shen-4.1"
+summary = "Fixed `y-or-n?` and suppressed compiler warnings in CLisp."
+
+[[release]]
+language = "Shen"
+version = "4.2"
+date = 2012-07-17
+link = "https://groups.google.com/g/qilang/c/xkEBcaZ5GNs"
+tag = "shen-4.2"
+summary = "Allowed `T` as a variable, corrected vector print order and made `map` and `remove` tail recursive."
+
+[[release]]
+language = "Shen"
+version = "5.0"
+date = 2012-08-08
+link = "https://groups.google.com/g/qilang/c/J-hUN6nh-JY"
+tag = "shen-5.0"
+summary = "Introduced `protect` for free variables. Removed backslash as an escape character, corrected the type of `intern` and supplied a type for `adjoin`."
+
+[[release]]
+language = "Shen"
+version = "6.0"
+date = 2012-08-14
+link = "https://groups.google.com/g/qilang/c/ybnzAh-mBzc"
+tag = "shen-6.0"
+summary = "Added `stoutput`, Unix time, `<!>` and `?x` in Shen-YACC. The reader can splice the characters of a string into the input using `$`. Fixed the type of `stinput` and the behavior of `fill-vector`."
+
+[[release]]
+language = "Shen"
+version = "6.1"
+date = 2012-08-24
+link = "https://groups.google.com/g/qilang/c/_7TQizaBDys"
+tag = "shen-6.1"
+recovered = "from a copy in another project"
+summary = "Corrected `stoutput`, extended `str` to streams and closures, and changed the printed failure value to `...`. Centralized initialization of globals."
+
+[[release]]
+language = "Shen"
+version = "7.0"
+date = 2012-10-25
+link = "https://groups.google.com/g/qilang/c/I1-m3GN3J1Y"
+tag = "shen-7.0"
+highlight = "New language feature"
+summary = "Added `enable-type-theory` to switch Shen’s built-in type theory on or off. This lets a language implemented in Shen supply its own typing rules."
+
+[[release]]
+language = "Shen"
+version = "7.1"
+date = 2012-12-17
+link = "https://groups.google.com/g/qilang/c/MwEECJZrU6Y"
+tag = "shen-7.1"
+summary = "Corrected `write-file`, declared the arity of `get-time` and registered `unix` as a system function."
+
+[[release]]
+language = "Shen"
+version = "8.0"
+date = 2013-01-22
+link = "https://groups.google.com/g/qilang/c/0K3ni7XlEvk"
+tag = "shen-8.0"
+highlight = "New language feature"
+summary = "Added zero-argument functions and `read-from-string`."
+
+[[release]]
+language = "Shen"
+version = "9.0"
+date = 2013-03-10
+link = "https://groups.google.com/g/qilang/c/7EJwdingCrM"
+tag = "shen-9.0"
+highlight = "Major part replaced"
+summary = "Introduced Shen-YACC II with types and guards. Added `string->symbol` and made `stinput`, `stoutput` and `inferences` zero-argument functions. Reworked printing and fixed hangs under SBCL."
+
+[[release]]
+language = "Shen"
+version = "9.1"
+date = 2013-03-21
+link = "https://groups.google.com/g/qilang/c/JicbbUkBi4g"
+tag = "shen-9.1"
+summary = "Refactored the type checker and corrected type rewriting and reader error handling."
+
+[[release]]
+language = "Shen"
+version = "9.2"
+date = 2013-03-28
+link = "https://groups.google.com/g/qilang/c/yh4peeF-YPI"
+tag = "shen-9.2"
+summary = "Registered the arity of `absvector`, made `in` a system function and revised the Common Lisp implementations of `absvector` and `pr`. Removed a duplicate `rcons` form."
+
+[[release]]
+language = "Shen"
+version = "10"
+date = 2013-04-23
+link = "https://groups.google.com/g/qilang/c/Pkc9mWXKNs0"
+tag = "shen-10"
+summary = "Enabled single-line comments beginning with `\\\\`. Registered arities for `intern` and `tlstr` and removed `?x` from Shen-YACC."
+
+[[release]]
+language = "Shen"
+version = "10.1"
+date = 2013-05-07
+link = "https://groups.google.com/g/qilang/c/9ALmBNOnZSA"
+tag = "shen-10.1"
+summary = "Corrected datatype inclusion and exclusion, including `include-all-but`. Fixed `defcc` inside packages. Added `read+`, which reads an expression and checks its type."
+
+[[release]]
+language = "Shen"
+version = "11"
+date = 2013-05-11
+link = "https://groups.google.com/g/qilang/c/WjqdmZpkx_Q"
+tag = "shen-11"
+summary = "Added an option to emit type annotations in KLambda. Fixed the missing `Native` directory in the distribution."
+
+[[release]]
+language = "Shen"
+version = "12"
+date = 2013-06-10
+link = "https://groups.google.com/g/qilang/c/BnXlEduKaWo"
+tag = "shen-12"
+summary = "Added `kill` to Shen-YACC. The type checker now treats the result of `defmacro` as a unit value. Moved comparison helpers such as `equal?` and `greater?` into the Shen package."
+
+[[release]]
+language = "Shen"
+version = "13"
+date = 2013-07-03
+link = "https://groups.google.com/g/qilang/c/M5iFzoxx7QQ"
+tag = "shen-13"
+recovered = "from a copy in another project"
+highlight = "Major part replaced"
+summary = "Switched to byte-oriented I/O. `input`, `input+` and `read` can work with a specified stream. Corrected the number grammar in the specification."
+
+[[release]]
+language = "Shen"
+version = "13.1"
+date = 2013-07-25
+link = "https://groups.google.com/g/qilang/c/55OeyhPR9pQ"
+tag = "shen-13.1"
+summary = "Made `tc?` a zero-argument function, corrected `write-to-file` and fixed variable sharing in the type checker."
+
+[[release]]
+language = "Shen"
+version = "13.2"
+date = 2013-09-01
+link = "https://groups.google.com/g/qilang/c/VfWJLw0Tu5w"
+tag = "shen-13.2"
+summary = "The SBCL announcement describes `exec` for invoking the operating system. The bundled notes also record a fix to `type` and zero-argument queries for `os`, `port`, `porters`, `implementation`, `version` and `language`."
+
+[[release]]
+language = "Shen"
+version = "13.2.1"
+date = 2013-09-03
+link = "https://groups.google.com/g/qilang/c/GP4PZbJNQw4"
+tag = "shen-13.2.1"
+summary = "The SBCL distribution included an optional extension for operating-system calls and concurrency. Other ports did not need to implement it."
+
+[[release]]
+language = "Shen"
+version = "14"
+date = 2013-11-27
+link = "https://groups.google.com/g/qilang/c/3DXJWo0hcRc"
+tag = "shen-14"
+summary = "Added list handling to Shen-YACC, removed `kill` and fixed `prolog?`. The release accompanied the second edition of *The Book of Shen*."
+
+[[release]]
+language = "Shen"
+version = "14.1"
+date = 2014-01-20
+link = "https://groups.google.com/g/qilang/c/HK3AQyv6-jw"
+tag = "shen-14.1"
+summary = "Fixed the profiler and restored the zero-argument form of `read-byte`. The release notes also record removal of `read+`."
+
+[[release]]
+language = "Shen"
+version = "14.2"
+date = 2014-01-26
+link = "https://groups.google.com/g/qilang/c/L0kfIbVu-vI"
+tag = "shen-14.2"
+recovered = "from a copy in another project"
+summary = "Corrected an arity error in Shen-YACC."
+
+[[release]]
+language = "Shen"
+version = "15"
+date = 2014-02-11
+link = "https://groups.google.com/g/qilang/c/xc1zzltI3Dc"
+tag = "shen-15"
+highlight = "New language feature"
+summary = "Restored `kill` in Shen-YACC and expanded type synonym handling into a full rewriting procedure."
+
+[[release]]
+language = "Shen"
+version = "15.1"
+date = 2014-08-15
+link = "https://groups.google.com/g/qilang/c/mtu3ah1CEIY"
+tag = "shen-15.1"
+highlight = "Major part replaced"
+summary = "Rewrote the Common Lisp backend. The notes also list fixes to `subst`, the arity of `type` and cancellation of reads with `^`."
+
+[[release]]
+language = "Shen"
+version = "16"
+date = 2014-09-17
+link = "https://groups.google.com/g/qilang/c/_m3BqxPvMEc"
+tag = "shen-16"
+summary = "Added `(it)`. The reader records the input text so it can be retrieved as a string."
+
+[[release]]
+language = "Shen"
+version = "17"
+date = 2015-02-03
+link = "https://groups.google.com/g/qilang/c/pt1nmdcOOVU"
+tag = "shen-17"
+highlight = "Starts something new"
+summary = "Adopted the three-clause BSD license. Added dot notation for native Lisp calls, revised the type checker to handle non-left-linear patterns and gave the Lisp backend faster vector access. New system functions include `unput` and `package?`."
+
+[[release]]
+language = "Shen"
+version = "17.1"
+date = 2015-02-12
+link = "https://github.com/Shen-Language/shen-sources/commit/aad3a5700571c3cc30300fdb0aa7785401c6fcf1"
+tag = "shen-17.1"
+summary = "Added coverage of `function` to the standard tests. `function` now wraps a function of unknown arity in a lambda that takes one argument."
+
+[[release]]
+language = "Shen"
+version = "17.2"
+date = 2015-02-24
+link = "https://groups.google.com/g/qilang/c/Qv4mCOvtgI0"
+tag = "shen-17.2"
+summary = "Fixed `result-type` in the type checker. The reported example was a zero-argument function declared to return a number. Shen 17.1 rejected its numeric body when type checking was enabled."
+
+[[release]]
+language = "Shen"
+version = "17.3"
+date = 2015-03-02
+link = "https://groups.google.com/g/qilang/c/b0OWAZO5GOA"
+tag = "shen-17.3"
+summary = "Fixed two of three reported bugs. For arity zero, `function-abstraction` now returns the symbol directly instead of constructing a `freeze` expression."
+
+[[release]]
+language = "Shen"
+version = "17.4"
+date = 2015-03-30
+link = "https://groups.google.com/g/qilang/c/VJNET0aqBA8"
+tag = "shen-17.4"
+summary = "Described by Mark: expand `function` to a lambda when the arity is known and positive, and otherwise look the function up at runtime. A separate public release is not confirmed."
+
+[[release]]
+language = "Shen"
+version = "18"
+date = 2015-03-31
+link = "https://groups.google.com/g/qilang/c/0-hhHEcVMeE"
+tag = "shen-18"
+summary = "Fixed dynamic binding of `function`. The kernel builds symbol-table entries from function arities."
+
+[[release]]
+language = "Shen"
+version = "18.1"
+date = 2015-03-31
+link = "https://groups.google.com/g/qilang/c/md1zumvBOyI"
+tag = "shen-18.1"
+summary = "The first Shen 18 distribution omitted the step of compiling Shen 18 with itself. Mark reran the compiler to regenerate KLambda and replaced some uses of `function` with explicit lambdas. He reported that the test suite ran faster under 18.1."
+
+[[release]]
+language = "Shen"
+version = "19"
+date = 2015-04-02
+link = "https://groups.google.com/g/qilang/c/M4cYB4Z-sJk"
+tag = "shen-19"
+summary = "Introduced `internal`, registered the arity of `systemf` and added `EQL` to the Common Lisp backend."
+
+[[release]]
+language = "Shen"
+version = "19.1"
+date = 2015-04-28
+link = "https://github.com/Shen-Language/shen-sources/commit/26ff75e4c2ca5f897c436722ccd8745fb8f4ba98"
+tag = "shen-19.1"
+summary = "Fixed variable replacement in `ebr` so it respects bindings introduced by `lambda` as well as `/.`."
+
+[[release]]
+language = "Shen"
+version = "19.2"
+date = 2015-05-07
+link = "https://groups.google.com/g/qilang/c/6jTjtxr3psQ"
+tag = "shen-19.2"
+summary = "Made `receive` public and registered its arity. The syntax error reporter now handles input without a list of tokens to preview, avoiding a second failure in `shen.next-50`."
+
+[[release]]
+language = "Shen"
+version = "S31"
+date = 2021-10-26
+link = "https://groups.google.com/g/qilang/c/NjHeV1Uiq9o"
+tag = "S31"
+highlight = "Starts something new"
+summary = "Mark released the kernel under the three-clause BSD license and announced Windows builds for SBCL and CLisp. The distribution includes a Common Lisp backend and individual primitive implementations under `Primitives/`."
+
+[[release]]
+language = "Shen"
+version = "S31.01"
+date = 2021-11-01
+link = "https://groups.google.com/g/qilang/c/NjHeV1Uiq9o/m/gqJA2St2AgAJ"
+tag = "S31.01"
+summary = "Replaced an experimental upload with the intended S31 distribution."
+
+[[release]]
+language = "Shen"
+version = "S31.02"
+date = 2021-11-15
+link = "https://www.shenlanguage.org/legacy.html"
+tag = "S31.02"
+summary = "Moved Common Lisp backend functions into the `cl` package. The compiler removes `protect` wrappers from rules before generating KLambda."
+
+[[release]]
+language = "Shen"
+version = "S31.03"
+date = 2021-12-13
+link = "https://www.shenlanguage.org/legacy.html"
+tag = "S31.03"
+summary = "Protected type and arity information when an attempt to redefine a system function fails."
+
+[[release]]
+language = "Shen"
+version = "S32"
+date = 2022-02-11
+link = "https://groups.google.com/g/qilang/c/ywJQjKbF85U"
+tag = "S32"
+summary = "Corrected type synonym expansion and the handling of repeated variables in type patterns."
+
+[[release]]
+language = "Shen"
+version = "S32.01"
+date = 2022-05-15
+link = "https://groups.google.com/g/qilang/c/haKRUZyNen4"
+tag = "S32.01"
+summary = "Fixed calls with more arguments than the function’s declared arity. The reader applies the extra arguments through `(fn F)`."
+
+[[release]]
+language = "Shen"
+version = "S32.02"
+date = 2022-07-20
+link = "https://groups.google.com/g/qilang/c/WB37wnoL_as"
+tag = "S32.02"
+summary = "Corrected lambda expressions in Horn clauses. The Prolog compiler now explicitly extracts free variables."
+
+[[release]]
+language = "Shen"
+version = "S32.03"
+date = 2022-07-30
+link = "https://groups.google.com/g/qilang/c/1H-J9-v6mBE"
+tag = "S32.03"
+summary = "Fixed `integer?` in the backend and corrected spurious mode declarations in the sequent compiler."
+
+[[release]]
+language = "Shen"
+version = "S33.01"
+date = 2022-09-09
+link = "https://groups.google.com/g/qilang/c/qjMjESjAVzg"
+tag = "S33.01"
+highlight = "New language feature"
+summary = "Introduced `foreign` for calls into the host language. The REPL now ignores stray whitespace in `!` and `%` history commands."
+
+[[release]]
+language = "Shen"
+version = "S34"
+date = 2022-10-28
+link = "https://groups.google.com/g/qilang/c/-tvy3TUia2o"
+tag = "S34"
+highlight = "New language feature"
+summary = "Added dynamic clause assertion and retraction to Shen Prolog. Corrected a compiler name clash."
+
+[[release]]
+language = "Shen"
+version = "S34.1"
+date = 2022-11-27
+link = "https://groups.google.com/g/qilang/c/5qqVcRRqWGI"
+tag = "S34.1"
+summary = "Fixed a type-checking error. The checker builds assumptions for rule arguments from the corresponding function type before checking the result."
+
+[[release]]
+language = "Shen"
+version = "S34.2"
+date = 2022-12-07
+link = "https://groups.google.com/g/qilang/c/ydNNoFAGUkE"
+tag = "S34.2"
+summary = "Added support for polymorphic Shen-YACC types. The compiler inserts a result annotation only when the result type contains no type variables."
+
+[[release]]
+language = "Shen"
+version = "S34.3"
+date = 2023-03-27
+link = "https://groups.google.com/g/qilang/c/gb3Ihs19Owc"
+tag = "S34.3"
+summary = "Fixed `destroy`. It now stores the updated signature list after removing a function."
+
+[[release]]
+language = "Shen"
+version = "S34.4"
+date = 2023-06-10
+link = "https://groups.google.com/g/qilang/c/agtIuEl6ec4"
+tag = "S34.4"
+summary = "Fixed `curry-type` and corrected how `unwind-types` walks the declaration table after a failed load."
+
+[[release]]
+language = "Shen"
+version = "S34.5"
+date = 2023-07-28
+link = "https://groups.google.com/g/qilang/c/g7CxNR7RCV8"
+tag = "S34.5"
+summary = "Reworked the implementation of dynamic Prolog clauses, including insertion and retraction."
+
+[[release]]
+language = "Shen"
+version = "S34.6"
+date = 2023-09-04
+link = "https://groups.google.com/g/qilang/c/qxNoyfjlzEQ"
+tag = "S34.6"
+summary = "Adapted the kernel for Yggdrasil. The loader translates `f-error` into a partial-function error. This is the first recovered distribution with a bundled `StLib/` tree."
+
+[[release]]
+language = "Shen"
+version = "S35"
+date = 2023-10-02
+link = "https://groups.google.com/g/qilang/c/vfK5bwmAxTQ"
+tag = "S35"
+summary = "Simplified the Shen-YACC `==>` type. A parser now takes the input list directly and returns the remaining input paired with the semantic result."
+
+[[release]]
+language = "Shen"
+version = "S36"
+date = 2023-12-14
+link = "https://groups.google.com/g/qilang/c/I6qo7ym1rN8"
+tag = "S36"
+summary = "Isolated the working storage for Prolog calls and reused memory when adding and retracting clauses."
+
+[[release]]
+language = "Shen"
+version = "S37"
+date = 2024-01-10
+link = "https://groups.google.com/g/qilang/c/tOhMFxKEzHg"
+tag = "S37"
+summary = "Improved factorization of compiled patterns. The compiler now treats repeated recognition tests and selector expressions separately."
+
+[[release]]
+language = "Shen"
+version = "S37.1"
+date = 2024-01-12
+link = "https://groups.google.com/g/qilang/c/_8oTjPQleRE/m/_kMmvvfPBwAJ"
+tag = "S37.1"
+summary = "Restored a check in `factor-recognisors` that skips factorization when the patterns have no overlapping tests to share."
+
+[[release]]
+language = "Shen"
+version = "S38"
+date = 2024-02-01
+link = "https://groups.google.com/g/qilang/c/r_Mu0Xsfu0Q"
+tag = "S38"
+summary = "Reorganized macro processing around shared tests. Mark reported a twofold reader speedup."
+
+[[release]]
+language = "Shen"
+version = "S38.1"
+date = 2024-03-19
+link = "https://groups.google.com/g/qilang/c/jhZjJlqI0VQ"
+tag = "S38.1"
+summary = "Fixed a regression in `shen.process-def` introduced in S38 and reported by Bruno Deferrari. Macro registration now passes `(fn F)` to `record-macro`."
+
+[[release]]
+language = "Shen"
+version = "S38.2"
+date = 2024-04-23
+link = "https://groups.google.com/g/qilang/c/qp6ivkdv9Gw"
+tag = "S38.2"
+summary = "Corrected the REPL history commands `%` and `!`, including handling an empty argument after `!`."
+
+[[release]]
+language = "Shen"
+version = "S38.3"
+date = 2024-05-13
+link = "https://groups.google.com/g/qilang/c/ycepolYGDb8"
+tag = "S38.3"
+summary = "Fixed reported kernel issues. Removed stale entries for `pprint` and `interror` from the arity table and stopped exporting `pprint`."
+
+[[release]]
+language = "Shen"
+version = "S39"
+date = 2024-07-06
+link = "https://groups.google.com/g/qilang/c/VKRLviv8K0M"
+tag = "S39"
+summary = "Extended `fn` to zero-argument functions. Added queries including `factorise?`, `tracked` and `userdefs`. The distribution now groups StLib, Tk, concurrency and the IDE under `Lib/`."
+
+[[release]]
+language = "Shen"
+version = "S39.1"
+date = 2024-08-14
+link = "https://groups.google.com/g/qilang/c/tRMVp5oXOpA"
+tag = "S39.1"
+summary = "Fixed a name clash introduced in S39. Prolog and Shen-YACC now use `prolog-occurs?` for the recursive occurrence test, leaving `occurs?` available to query the setting. The copy on Mark’s site was repacked in May 2025 and its kernel lacks this fix."
+
+[[release]]
+language = "Shen"
+version = "S39.2"
+date = 2025-09-08
+link = "https://groups.google.com/g/qilang/c/NPMpl43VYdo"
+tag = "S39.2"
+summary = "Fixed a name clash that stopped a kernel rebuild with the error “occurs? is a system function”. The installer now asks whether to load the library. The recursive occurrence test is now called `occurs-check?`. StLib moved to `Lib/StLib`."
+
+[[release]]
+language = "Shen"
+version = "S40"
+date = 2025-12-30
+link = "https://groups.google.com/g/qilang/c/ZsAzaIfSG7M"
+tag = "S40"
+summary = "Improved reader diagnostics and added support for absolute paths. The bundled library updated Shen/Tk and let users choose components during installation. Added the path helpers `absolute` and `unabsolute`."
+
+[[release]]
+language = "Shen"
+version = "S41"
+date = 2026-02-08
+link = "https://groups.google.com/g/qilang/c/ZCT-Sem5ffI"
+tag = "S41"
+summary = "Announced as a smaller sequent compiler with richer context handling and explicit failure points."
+
+[[release]]
+language = "Shen"
+version = "S41.1"
+date = 2026-06-03
+link = "https://groups.google.com/g/qilang/c/bRjO-eYGHPs"
+tag = "S41.1"
+highlight = "Major part replaced"
+summary = "Fixed `input+` inside typed definitions, including a function returning `(list number)`. Shipped the revised sequent compiler. A rule can use `ctxt` to bind the current assumptions and `fail` to stop a proof branch. Mark’s announcement says S41 was delayed and S40 remained the available version until this release."
+
+[[release]]
+language = "Shen"
+version = "S41.2"
+date = 2026-07-11
+link = "https://groups.google.com/g/qilang/c/4ZVCG6VUT10"
+tag = "S41.2"
+summary = "Restored a warning when redefining a function changes its type. StLib simplified vector notation and the `FOR` construct."
+
+[[release]]
+language = "Shen"
+version = "S42"
+date = 2026-08-25
+link = "https://groups.google.com/g/qilang/c/ZnVm6Ctghl8"
+tag = "S42"
+summary = "Improved how the compiler shares repeated work across pattern matches. The compiler now factors selectors recursively. The type checker also handles a zero-argument function’s result type separately when checking a redefinition."
+
+[[release]]
+language = "Shen"
+version = "S43"
+date = 2026-10-08
+link = "https://groups.google.com/g/qilang/c/KX8aWX1B_Jk"
+tag = "S43"
+summary = "Restored support for types with multiple arguments in the sequent compiler. Replaced the port-specific stream predicates with the KLambda primitive `char-stream?`, removed the unused `*system*` variable and trimmed redundant exports."
+
+[[release]]
+language = "Shen"
+version = "S43.1"
+date = 2026-10-12
+link = "https://groups.google.com/g/qilang/c/KX8aWX1B_Jk"
+tag = "S43.1"
+summary = "A further cleanup four days after S43. Compared with S42, the kernel exports and types `char-stream?`, `read-unit-string` and `write-string`."

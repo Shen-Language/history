@@ -1,0 +1,85 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The history of SEQUEL, Qi and Shen</title>
+<meta name="description" content="The history of SEQUEL, Qi and Shen, three programming languages by Mark Tarver: the story from 1989 to today, and what changed in {{count}} releases.">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,400&family=Fira+Sans:ital,wght@0,400;0,600;1,400&family=Fira+Mono&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101216);--ink:light-dark(#14161a,#eef0f3);--mute:light-dark(#5b616b,#a4abb6);--line:light-dark(#d5d8de,#343a45);--a:light-dark(#1238c8,#9fb4ff);--mark:light-dark(#e3e9ff,#25346b);
+--w:1040px;--g:24px;--e:max(20px,4vw,calc((100vw - var(--w))/2));--serif:"Source Serif 4",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Fira Sans",system-ui,sans-serif;overflow-x:clip}
+body>header,main{margin-inline:var(--e)}
+/* The main site's pattern, at the sides only. It is a light image, so dark mode goes without. */
+@media (prefers-color-scheme:light) and (min-width:900px){
+body{position:relative;isolation:isolate;background:url(background.png) center top}
+body::before{content:"";position:absolute;z-index:-1;inset:0;--in:calc(var(--e) - 20px);--fade:min(var(--in),280px);background:linear-gradient(to right,#fff0 calc(var(--in) - var(--fade)),#fff3 calc(var(--in) - .75*var(--fade)),#fff8 calc(var(--in) - .5*var(--fade)),#fffc calc(var(--in) - .25*var(--fade)),#fff var(--in),#fff 60%,#fff0 60%),linear-gradient(to left,#fff0 calc(var(--in) - var(--fade)),#fff3 calc(var(--in) - .75*var(--fade)),#fff8 calc(var(--in) - .5*var(--fade)),#fffc calc(var(--in) - .25*var(--fade)),#fff var(--in),#fff 60%,#fff0 60%)}
+}
+h1,h2,.rule{font-family:var(--serif);font-weight:300;margin:0;text-wrap:balance}
+h1{font-size:clamp(24px,2.4vw,30px);line-height:1.12;letter-spacing:-.01em}
+h2{font-size:30px;line-height:1.15;letter-spacing:-.005em}h2 small{display:block;font:400 16px/1.5 "Fira Sans",sans-serif;letter-spacing:0;color:var(--mute);margin-top:4px}
+p{max-width:62ch;margin:0 0 16px}.n{font-size:15px;color:var(--mute);margin-bottom:0}a{color:var(--a);text-underline-offset:3px;text-decoration-thickness:1px}
+body>header{padding-block:12px 36px}
+.home{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-bottom:12px;color:var(--ink);text-decoration:none}.home:hover span{text-decoration:underline}.home svg{height:34px;width:auto;fill:light-dark(#444,#cfd4dc)}
+.rule{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);margin-top:clamp(24px,3vw,40px);font-size:clamp(48px,8vw,96px);line-height:.95;letter-spacing:-.035em;position:relative}
+.rule small{display:block;font:400 15px/1.4 "Fira Sans",sans-serif;letter-spacing:0;color:var(--mute);margin-top:8px;text-indent:0;white-space:nowrap}
+.prem,.con{grid-column:1/-1;display:grid;grid-template-columns:subgrid;text-indent:-.045em}
+.prem{padding-bottom:16px}.prem>:first-child{grid-column:1/9}.prem>:last-child{grid-column:9/-1}
+.con{display:block;padding-top:14px;color:var(--a)}
+.rule::after{content:"";grid-column:1/-1;grid-row:2;height:3px;background:var(--ink)}.prem{grid-row:1}.con{grid-row:3}
+.lab{grid-column:9/-1;grid-row:3;font:italic 400 19px/1 var(--serif);letter-spacing:0;text-indent:0;padding-top:16px;justify-self:end}
+.lead{font:300 clamp(21px,2vw,25px)/1.35 var(--serif);max-width:34em;margin:0 0 36px;text-wrap:pretty}
+.era{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);border-top:3px solid var(--ink);padding-block:18px 36px}
+.era>header{grid-column:1/4;position:sticky;top:26px;align-self:start}.era>div{grid-column:4/-1}
+.era h2{font-size:38px;line-height:1;letter-spacing:-.025em}.era>header p{color:var(--mute);margin:8px 0 0}#shen h2{color:var(--a)}
+.ev{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));column-gap:var(--g);padding-bottom:22px}.ev:last-child{padding-bottom:0}
+.y{grid-column:1/3;font:300 22px/1.2 var(--serif);font-variant-numeric:lining-nums;color:var(--mute)}.tx{grid-column:3/10}
+h3{font:400 20px/1.3 var(--serif);margin:0 0 4px;text-wrap:balance}.tx p{margin-bottom:8px;max-width:70ch}.tx>:last-child{margin-bottom:0}
+figure{margin:12px 0;border-left:2px solid var(--a);padding-left:16px}figcaption{color:var(--mute);font-size:14px;margin-bottom:6px}
+pre{margin:0;font:14px/1.45 "Fira Mono",monospace;overflow-x:auto}
+dl{margin:0;display:grid;gap:3px;max-width:480px}dl div{display:grid;grid-template-columns:150px minmax(0,1fr);align-items:center;font-size:14px}dd{margin:0;display:grid;grid-template-columns:minmax(0,1fr) 92px;align-items:center;gap:12px}dd i{height:10px;background:var(--ink)}dl div:last-child i{background:var(--a)}dd b{font-weight:400}
+a:focus-visible,button:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+.yr li:target{background:var(--mark);box-shadow:-8px 0 var(--mark),8px 0 var(--mark)}.yr li{scroll-margin-top:24px}
+.rl{border-top:3px solid var(--ink);padding-block:18px 40px}.rl>h2{font-size:38px;line-height:1.05;letter-spacing:-.025em;margin-bottom:8px}.rl>p{max-width:none}
+.strip{margin:18px 0 4px}.tk{position:relative;height:48px;border-bottom:1px solid var(--ink)}.tk i{position:absolute;bottom:0;width:2px;height:100%;background:var(--a)}.tk i.q{background:var(--ink)}.lang{font:300 28px/1.1 var(--serif);margin:0;padding:12px 0 8px;border-top:2px solid var(--ink)}.lang.b{color:var(--a);margin-top:14px}.lang+.yr{border-top:0;padding-top:4px}.tk i.m,.tk i.u{height:45%;background:var(--mute)}.tk span{position:absolute;bottom:10px;text-align:center;color:var(--mute);font-size:15px}
+.ax{position:relative;height:26px;font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}.ax b{font-weight:400;position:absolute;top:5px;border-left:1px solid var(--line);padding-left:5px}
+.tabs{display:flex;gap:24px;margin-bottom:14px}button{font:inherit;min-height:44px;padding:0;border:0;border-bottom:2px solid transparent;background:none;color:var(--mute);cursor:pointer}button[aria-pressed=true]{color:var(--ink);font-weight:600;border-color:var(--a)}
+.hi .x{display:none}.why{display:none}.hi .why{display:inline;color:var(--ink)}.yr{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);border-top:1px solid var(--line);padding-block:10px 2px}
+.hi .yr.x{display:none}.yr h4{grid-column:1/3;font:300 22px/1.2 var(--serif);color:var(--mute);margin:0;position:sticky;top:20px;align-self:start}
+.yr ol{grid-column:3/-1;list-style:none;margin:0;padding:0}.yr li{display:grid;grid-template-columns:96px minmax(0,1fr);column-gap:var(--g);padding-bottom:10px}.yr li>b{font:400 18px/1.3 var(--serif);font-variant-numeric:lining-nums}.yr li>b a{text-decoration:none}.yr li>b a:hover{text-decoration:underline}.yr p{margin:0;text-wrap:pretty;max-width:88ch}.yr .n{font-size:14px}.n a{color:inherit;text-decoration-color:var(--line)}
+code{font:.88em "Fira Mono",monospace;white-space:nowrap}.rl>.lg{margin-bottom:8px}.gap{color:var(--mute);border-top:1px solid var(--line);margin:0;padding-block:12px;max-width:none;font-style:italic}
+.src{border-top:1px solid var(--line);padding-block:14px 32px;margin:0;font-size:14px;max-width:none;color:var(--mute)}
+@media(max-width:800px){:root{--g:20px}.era,.ev,.yr{display:block}.yr h4{position:static;margin-bottom:6px}.yr li{grid-template-columns:62px minmax(0,1fr);column-gap:14px}.yr li>b,.yr li>div{grid-column:auto}.ax .o{display:none}.ax b{font-size:13px;padding-left:3px}.tk span{font-size:14px}.era>header{position:static;margin-bottom:16px}.ev{padding-bottom:20px}}
+@media(max-width:560px){.prem small{white-space:normal}.rule{font-size:17vw}.prem>:first-child{grid-column:1/10}.prem>:last-child{grid-column:10/-1}dl div{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header>
+<!-- The Shen logo, by Malcolm Still (https://mstill.io/) -->
+<a class="home" href="https://shen-language.github.io/"><svg viewBox="0 0 347.94523 391.13333" aria-hidden="true"><path d="m 36.269093,12.005361 c -1.558962,-0.03147 -2.996035,0.07448 -4.279687,0.348438 0.94,2.14 1.599063,4.720938 3.739063,6.010938 8.97935,6.33416 22.024324,8.05228 28.890624,19.218749 5.323111,8.311251 7.803047,19.884006 9.399999,30.440626 1.21,9.729997 0.509688,19.590317 0.479688,29.370309 -20.496129,5.226599 -24.120101,43.678559 -24.220311,66.649999 -5.2111,13.73146 -16.677188,35.32137 -22.279688,53.85938 -2.65245,6.5078 -10.246182,27.51143 1.160938,41.47968 5.97,-0.19 11.95,-1.33937 17.35,-3.90937 16.27419,-10.43812 29.419925,-22.89927 49.749997,-29.85938 -1.46,6.96001 -3.441248,13.83969 -4.131248,20.92969 L 215.10971,296.03348 82.928468,260.46473 c -23.394549,-5.35502 -58.073962,2.07908 -68.189062,29.26875 -9.5164337,28.57715 6.975293,48.50368 30.739063,59.78751 3.303644,-7.07613 6.290582,-14.65424 8.41875,-20.76875 -2.244688,0.60032 -9.365395,3.84952 -11.55625,4.60156 l -0.448438,-0.70469 c 7.021178,-3.70635 13.257627,-6.31001 19.521875,-11.29531 -2.048931,-0.93964 -10.570887,-2.8056 -12.779687,-3.26563 l 0.04218,-0.85937 c 5.872732,0.70472 11.692714,1.89267 17.64375,1.91875 -2.362144,2.4535 -5.049466,4.54233 -7.803125,6.53906 1.487759,2.97552 2.954381,5.48323 3.776562,8.73281 l -1.098437,0.47344 c -0.97918,-1.1829 -2.893808,-6.04228 -3.670312,-7.2625 -3.767284,7.73427 -6.93504,15.41206 -9.515625,23.04844 5.003041,2.20239 10.285643,4.03521 15.6875,5.50156 3.3456,-5.54471 5.357213,-9.85231 7.885937,-14.45 -3.106023,-0.71898 -4.909437,-1.24404 -8.826562,-1.92188 2.871114,-6.77321 4.504729,-12.93479 6.31875,-20.07343 0.717779,1.25284 1.569825,1.75569 2.551562,2.53281 2.060013,0.85321 4.064781,2.21806 6.270317,2.75313 0.6994,-1.89217 1.341072,-3.91614 1.959376,-5.87813 -0.773112,-2.17616 -1.45296,-4.38028 -2.042192,-6.60625 1.59348,1.5767 3.561232,3.47636 4.004688,5.55781 l 0.03592,0.003 c -0.01552,0.0623 -0.0056,0.0242 -0.02032,0.0844 0.40304,2.27632 -1.714344,4.75091 -1.995312,7.22031 3.680248,0.70965 6.283272,1.60497 9.976568,1.70937 -3.158232,6.5122 -5.58864,11.82972 -8.525,18.45938 -2.44084,-1.86742 -4.296752,-2.2355 -7.814064,-3.13282 -2.029704,3.51392 -4.465271,8.66597 -6.40313,14.61094 16.711818,4.03286 34.20516,4.60058 47.725,1.69531 30.8658,26.76783 86.1916,27.77211 118.57032,-0.51093 39.17152,8.78515 115.80686,-11.849 100.60937,-66.1 -8.51131,-29.84141 -40.42938,-37.23392 -69.83906,-31.75938 -8.96,-9.42 -9.05031,-22.98031 -12.52031,-34.77031 17.96551,4.87664 31.84273,17.69817 48.29062,28.59062 5.94,3.72 12.98875,5.51567 19.96875,4.80938 9.81243,-19.03282 4.10987,-28.41707 -1.72969,-46.15938 -7.40028,-15.91772 -15.24652,-31.8327 -21.02968,-49.89062 -1.4121,-22.95467 3.24028,-51.58289 -23.22032,-66.029689 -0.80064,-7.266128 0.32002,-15.52164 -0.0297,-23.790624 0.43,-9.409998 2.05969,-18.859999 5.42969,-27.699999 6.10393,-15.780669 18.20302,-18.86484 32.42031,-26.65 2.19,-1.579999 3.59,-3.919374 4.4,-6.459374 -17.72103,-0.935551 -34.79044,10.281545 -54,10.909374 -10.17828,-1.759329 -20.73858,-8.915297 -32.12968,-9.979687 2,4.69 5.80937,8.170313 8.55937,12.370313 4.4,5.78 7.1,12.62 9.7,19.35 3.44,9.75 1.86094,20.440312 -1.18906,30.070309 -3.36,6.64 -3.39,14.27032 -5.85,21.220312 -3.41,3.550008 -8.23031,5.099995 -12.22031,7.849995 -5.58476,1.97571 -11.62032,1.52876 -17.37032,2.01876 6.92587,-20.637283 8.10819,-54.248689 -15.24062,-60.679689 -3.93175,-1.64748 -6.47785,-7.216305 -11.33906,-8.671875 -6.79567,-2.11749 -13.94273,-2.003252 -21.56094,-0.107812 -5.83,2.09 -9.24938,8.280312 -15.40938,9.670312 -23.17153,5.4595 -18.25808,41.004165 -10.9,59.889064 -4.72836,0.18755 -10.95098,-0.87214 -16.22031,-1.01876 -3.99,-2.4 -7.90969,-4.94124 -12.17969,-6.831243 -4.7,-3.62 -4.96624,-14.979376 -7.45624,-19.809376 -3.250006,-6.909997 -2.344382,-9.93031 -3.384382,-17.47031 -1.15,-14.1 5.801252,-27.219062 13.531252,-38.489062 1.96,-3.29 5.67,-5.521251 6.55,-9.381251 -9.31731,0.369491 -20.72362,8.202303 -31.31094,9.720313 C 77.77758,25.41677 51.339041,12.309403 36.269069,12.005181 Z M 60.997219,306.20224 c 2.479598,2.45349 5.885726,5.68894 3.001562,9.17344 -1.187596,-3.00163 -2.179379,-6.06742 -3.001562,-9.17344 z m 9.284375,18.06249 c -0.738802,1.73063 -1.428198,3.86988 -1.83125,5.44532 2.440447,0.63946 4.266268,1.52257 6.732812,2.13594 0.900488,-1.95758 1.196504,-2.62017 1.640624,-4.99219 -2.146616,-0.56946 -4.02344,-1.71587 -6.542186,-2.58907 z m 8.751562,3.25782 -1.687496,5.01562 c 1.697176,0.61064 3.054776,0.68649 5.2,1.51719 0,0 -0.04392,1.13203 -1.181256,1.8875 -1.513376,-0.1678 -3.925344,-1.1161 -4.917184,-1.14218 -0.63948,1.91841 -1.91692,3.45317 -2.034376,5.48906 2.375192,0.63946 3.941992,1.21466 6.317184,1.86718 1.957584,-4.16312 4.459848,-8.19572 5.856256,-12.59375 -2.269608,-1.11009 -4.956072,-1.02267 -7.553128,-2.04062 z m -11.220312,4.62813 c -0.535071,2.16637 -1.311597,3.30568 -1.8,5.61562 2.7493,1.11049 3.899557,1.21356 6.390624,1.70156 0.665576,-1.68351 1.369632,-3.56611 2.12656,-5.18438 -2.474848,-0.97681 -4.198434,-1.12792 -6.717184,-2.1328 z"/></svg><span>Shen Language</span></a>
+<h1>The history of SEQUEL, Qi and Shen</h1>
+<div class="rule" role="img" aria-label="Lineage drawn as an inference rule: from SEQUEL and Qi, infer Shen"><div class="prem"><div class="s">SEQUEL<small>introduced 1992</small></div><div class="q">Qi<small>released 2005</small></div></div><i class="lab" aria-hidden="true">Tarver</i><div class="con h">Shen<small>released 2011</small></div></div></header>
+<main>{{story}}
+<section class="rl" id="releases"><h2>Release by release</h2><p>What changed in {{count}} recorded versions of Qi and Shen. Dates open the announcement or record, and blue version numbers open the source.</p>{{timeline}}<div class="tabs"><button id="bh" aria-pressed="true">Highlights</button><button id="ba" aria-pressed="false">All {{count}} releases</button></div><div id="list" class="hi">{{releases}}</div></section><p class="src">The story, including its figures, is retold from Mark Tarver’s <a href="https://groups.google.com/g/qilang/c/mizEPRFRbIM/m/pf0n_sYEAgAJ">own account of the history</a>. Qi release dates and changes come from the mailing list, the archived Lambda Associates site and the recovered sources. Shen’s are condensed from the <a href="https://github.com/Shen-Language/original-shen-sources/blob/main/CHANGELOG.md">reconstructed changelog</a>.</p></main>
+
+<script>
+{
+  const highlights = document.getElementById('bh'), all = document.getElementById('ba'), list = document.getElementById('list');
+  const show = only => {
+    list.classList.toggle('hi', only);
+    highlights.setAttribute('aria-pressed', only);
+    all.setAttribute('aria-pressed', !only);
+  };
+  // A link to a release that the highlights leave out shows every release first.
+  const follow = () => {
+    const item = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (item && list.contains(item)) {
+      if (item.classList.contains('x')) show(false);
+      item.scrollIntoView();
+    }
+  };
+  highlights.onclick = () => show(true);
+  all.onclick = () => show(false);
+  addEventListener('hashchange', follow);
+  follow();
+}
+</script>
+</body></html>
