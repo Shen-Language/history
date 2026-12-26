@@ -85,6 +85,12 @@ Shen, 2011 | 43
 
 A public appeal in 2010 pays for the work. Shen appears in September 2011,[^shen17] running on 43 instructions known as KLambda. It is named for the highest form of energy in Taoism, and the Chinese word for spirit.[^account]
 
+### 2011: The 2011 Committee
+
+A month before the release, Tarver introduces a committee to advise on the language, and to take over its copyright should he die or be unable to go on. He chairs it, with [Vasil Diadov](https://github.com/vasil-sd) as vice-chairman, Kian Wilcox, Carl Shapiro and Willi Riha.[^committee]
+
+People who port Shen to a new platform, or contribute in other ways, are offered a seat.[^tradition] [Ramil Farkhshatov](https://github.com/gravicappa) and [Bruno Deferrari](https://github.com/tizoc) join in February 2012,[^seat1] [Håkan Råberg](https://github.com/hraberg) in April,[^seat2] Joel Shellman in November,[^seat3] [Greg Spurrier](https://github.com/gregspurrier) in 2013,[^seat4] [Mark Thom](https://github.com/mthom) in 2015,[^tradition] [Aditya Siram](https://github.com/deech) in 2016,[^seat5] [Tatsuya Tsuda](https://github.com/otabat) in 2017,[^seat6] and [Chris Double](https://github.com/doublec) and Neal Alexander in 2021.[^seat7] That December Deferrari becomes vice-chairman.[^vice] Several earlier members are now emeritus.[^members]
+
 ### 2011–13: One language, many platforms
 
 The small core does its job. Within eighteen months of its release, Shen runs on Common Lisp, Scheme, Clojure, JavaScript, Java, Python and Ruby.[^account]
@@ -103,6 +109,10 @@ In April 2017 Koeninger sets up a repository for the SBCL port.[^sbcl] Within da
 
 Shen 17 moves to the BSD license in February.[^bsd]
 
+### 2016: The kernel passes to the community
+
+Without funding, Tarver has stopped maintaining the open-source kernel, whose last release was in May 2015.[^stopped] In October Siram proposes developing it on GitHub,[^proposal] where Deferrari has kept a mirror of it.[^mirror] The mirror becomes the working repository. Deferrari releases Shen 19.3 from it in February 2017[^k193] and Shen 20 in April,[^k20] with contributions from Koeninger and others.[^contributors]
+
 ### 2018: A sleepless summer
 
 During a hot summer’s insomnia, Tarver writes a version of Shen’s parser generator whose output can itself be type checked. He describes it as the start of a new chapter.[^account]
@@ -114,6 +124,10 @@ In October Deferrari replaces the compiler of the Common Lisp port with an adapt
 ### 2021: Every line rewritten
 
 After working on it privately from 2019, Tarver releases a new kernel with every line rewritten: a new Prolog that can run for hours in limited memory, and a clean separation between a symbol and the function it names. It begins the S series, which modern Shen runs on.[^account]
+
+### 2022: The community kernel joins the S series
+
+In March Deferrari releases version 32 of the community kernel, the first full release based on Tarver’s new one.[^k32] Deferrari still maintains it, bringing in Tarver’s new S kernels for the ports to build on.[^kernels]
 
 ### 2026: Old ports, new ports
 
@@ -169,3 +183,22 @@ Others pick up old ports too. [Pierre Rouleau](https://github.com/pierre-rouleau
 [^swift]: Reuben Brooks, [shen-swift](https://github.com/pyrex41/shen-swift), first commit 20 June 2026
 [^wasm]: Reuben Brooks, [shen-wasm](https://groups.google.com/g/qilang/c/yZa3c99z764/m/8D0v1r8sBwAJ), 8 December 2026
 [^jit]: Bruno Deferrari, [Shen/JIT](https://groups.google.com/g/qilang/c/5KKZ3Y2GVSI/m/Cw4CCp3WAAAJ), 5 November 2026
+[^committee]: Mark Tarver, [2011 Committee](https://groups.google.com/g/qilang/c/V8Jw-EdhDFA/m/x7m4qFqptWwJ), 20 August 2011
+[^tradition]: Mark Tarver, [Mark Thom is newest 2011 committee member](https://groups.google.com/g/qilang/c/pXTwH1zWxoE/m/i-pIl7gLZpQJ), 2 April 2015
+[^stopped]: Mark Tarver, [Github, The Web Site & Suggestions](https://groups.google.com/g/qilang/c/xm4moizjI_4/m/5gtLTKntBgAJ), 2 October 2016
+[^proposal]: Aditya Siram, [Github, The Web Site & Suggestions](https://groups.google.com/g/qilang/c/xm4moizjI_4/m/4cuNKWXjBgAJ), 2 October 2016
+[^mirror]: Mark Tarver, [reply in the same thread](https://groups.google.com/g/qilang/c/xm4moizjI_4/m/l_LUZoDmBgAJ), 2 October 2016
+[^k193]: Bruno Deferrari, [changelog of the community kernel](https://github.com/Shen-Language/shen-sources/blob/master/CHANGELOG.md#193---2017-02-17), 17 February 2017
+[^k20]: Bruno Deferrari, [Shen OS Kernel 20.0 Release](https://groups.google.com/g/qilang/c/x0_TOtfxSrE/m/_rJDk84sBAAJ), 23 April 2017
+[^k32]: Bruno Deferrari, [Shen OS Kernel 32.0](https://github.com/Shen-Language/shen-sources/releases/tag/shen-32), 6 March 2022
+[^kernels]: [Releases of the community kernel](https://github.com/Shen-Language/shen-sources/releases)
+[^contributors]: [Contributors to the community kernel](https://github.com/Shen-Language/shen-sources/graphs/contributors)
+[^seat1]: Mark Tarver, [Two new committee members](https://groups.google.com/g/qilang/c/zvD2ejPzSmU/m/muXZk9TKA_oJ), 8 February 2012
+[^seat2]: Mark Tarver, [Håkan Råberg becomes latest 2011 committee member](https://groups.google.com/g/qilang/c/Jc_iQ5_-CVI/m/VSWxW2oGfpcJ), 6 April 2012
+[^seat3]: Mark Tarver, [Joel Shellman becomes 2011 committee member](https://groups.google.com/g/qilang/c/3YRW2C6Kcng/m/VIeKjPO6jd0J), 8 November 2012
+[^seat4]: Mark Tarver, [Greg Spurrier becomes 10th 2011 Committee Member](https://groups.google.com/g/qilang/c/xU2Sj_k631U/m/Fi9VHiHpLlEJ), 20 January 2013
+[^seat5]: Mark Tarver, [Deech (Aditya) becomes member of the 2011 committee](https://groups.google.com/g/qilang/c/DuyiDZe_sUg/m/1p0980h3BQAJ), 26 August 2016
+[^seat6]: Mark Tarver, [Tatsuya Tsuda newest 2011 committee member](https://groups.google.com/g/qilang/c/Vvas0aXANbA/m/v3_IGaMqAAAJ), 21 June 2017
+[^seat7]: Mark Tarver, [Elevation to the 2011 committee; Chris Double and Neal Alexander](https://groups.google.com/g/qilang/c/jmU1d1kX9Sw/m/qQw2XA8OBAAJ), 26 October 2021
+[^vice]: Mark Tarver, [Bruno Deferrari becomes vice-chairman of the 2011 committee](https://groups.google.com/g/qilang/c/__ActgFrZ_o/m/arCytkbnCgAJ), 3 December 2021
+[^members]: Mark Tarver, [Community](https://shenlanguage.org/community.html), members as of 2021
