@@ -6,7 +6,7 @@ The source of <https://shen-language.github.io/history/>: the story of Mark Tarv
 | --- | --- |
 | `data/releases.toml` | One record per release |
 | `content/history.md` | The story at the top of the page |
-| `template/page.html` | The page's layout, styles and script |
+| `template/page.html` | The page's layout, styles and script, with the further reading and the source note |
 | `static/` | Files copied as they are: the icons and background of the main site |
 | `build.py` | Checks those and writes `_site/index.html` |
 
